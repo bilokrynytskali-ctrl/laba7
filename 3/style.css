@@ -1,0 +1,63 @@
+/* Скидання */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8f8f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Контейнер галереї */
+.gallery {
+  width: 90%;
+  margin: 30px auto;
+  overflow: hidden;
+}
+
+/* Кожне фото */
+.gallery figure {
+  width: 30%;          /* три фото в ряд для великих екранів */
+  margin: 1.66%;
+  float: left;
+  text-align: center;
+}
+
+.gallery img {
+  width: 100%;
+  display: block;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+}
+
+.gallery img:hover {
+  filter: grayscale(0%);
+  transform: translateY(-5px);
+}
+
+.gallery figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* 📱 Адаптивність */
+
+/* Екрани від 640px до 960px → по 2 фото в ряд */
+@media (max-width: 960px) and (min-width: 641px) {
+  .gallery figure {
+    width: 45%;       /* два фото в ряд */
+    margin: 2.5%;
+  }
+}
+
+/* Екрани до 640px → по 1 фото в ряд */
+@media (max-width: 640px) {
+  .gallery figure {
+    width: 90%;       /* одне фото в ряд */
+    margin: 5% auto;
+    float: none;      /* щоб фото йшли одне під одним */
+  }
+}

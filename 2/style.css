@@ -1,0 +1,47 @@
+
+.site-header {
+  text-align: left;
+  margin: 30px 0;
+}
+
+.site-header h1 {
+  font-size: 36px;
+  color: #333;
+}
+
+.site-header p {
+  font-size: 16px;
+  color: #666;
+}
+
+.gallery {
+  width: 90%;
+  margin: 30px auto;
+  overflow: hidden;
+}
+
+.gallery figure {
+  width: 30%;
+  margin: 1.66%;
+  float: left;
+  text-align: left;
+}
+
+.gallery img {
+  width: 100%;
+  display: block;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+}
+
+.gallery img:hover {
+  filter: grayscale(0%);
+  transform: translateY(-5px);
+}
+
+
+.gallery figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #333;
+}
